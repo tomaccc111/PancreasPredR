@@ -1,0 +1,33 @@
+Package: PancreasPredR
+Title: Two-Stage Urinary Biomarker Prediction for Pancreatic Cancer
+Version: 0.1.0
+Authors@R: 
+    person(
+      given = "BIO215",
+      family = "Team",
+      role = c("aut", "cre"),
+      email = "344898056+tomaccc111@users.noreply.github.com"
+    )
+Description: Implements a reproducible two-stage cascade machine learning model
+    trained on non-invasive urinary biomarkers (creatinine, LYVE1, REG1B, TFF1)
+    and clinical demographics (age, sex) from the Debernardi et al. (2020)
+    pancreatic cancer cohort. Stage 1 screens Healthy controls versus Abnormal
+    pancreatic conditions using domain-engineered urinary dilution features, and
+    Stage 2 differentiates Benign hepatobiliary disease from Pancreatic Ductal
+    Adenocarcinoma (PDAC).
+License: MIT + file LICENSE
+URL: https://github.com/tomaccc111/PancreasPredR
+BugReports: https://github.com/tomaccc111/PancreasPredR/issues
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 4.1.0)
+Imports: 
+    stats,
+    xgboost
+Suggests: 
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
